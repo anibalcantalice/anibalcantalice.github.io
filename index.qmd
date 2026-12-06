@@ -1,5 +1,11 @@
 ---
 title: "Aníbal Cantalice"
+# Resumo para o Google e para links compartilhados
+description-meta: "Aníbal Cantalice, etnobiólogo e cientista de dados, doutor em Etnobiologia e Conservação da Natureza (UFRPE). Pesquisa sistemas socioecológicos com trabalho de campo e métodos quantitativos."
+open-graph:
+  description: "Aníbal Cantalice, etnobiólogo e cientista de dados, doutor em Etnobiologia e Conservação da Natureza (UFRPE). Pesquisa sistemas socioecológicos com trabalho de campo e métodos quantitativos."
+twitter-card:
+  description: "Aníbal Cantalice, etnobiólogo e cientista de dados, doutor em Etnobiologia e Conservação da Natureza (UFRPE). Pesquisa sistemas socioecológicos com trabalho de campo e métodos quantitativos."
 subtitle: "Cientista · Professor"
 about:
   template: trestles
@@ -89,43 +95,6 @@ about:
 
 
 /* =========================
-   ÍCONES
-   ========================= */
-
-.social-icons {
-  display: flex;
-  align-items: center;
-  gap: 19px;
-  margin-top: 0.25rem;
-  font-size: 1.25rem;
-}
-
-
-.social-icons a {
-  color: #5f6368;
-  text-decoration: none !important;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition:
-    color 0.2s ease,
-    transform 0.2s ease;
-}
-
-
-.social-icons a:hover {
-  color: #0d6efd;
-  transform: translateY(-2px);
-}
-
-
-/* Remove sublinhado dos ícones */
-.social-icons a::after {
-  display: none;
-}
-
-
-/* =========================
    RESPONSIVO
    ========================= */
 
@@ -140,12 +109,23 @@ about:
     max-width: 100% !important;
   }
 
-  .social-icons {
-    justify-content: center;
-    gap: 22px;
-    margin-top: 1rem;
+}
+
+
+/* =========================
+   FOTO MAIOR NO COMPUTADOR
+   (no celular continua como está)
+   ========================= */
+@media (min-width: 769px) {
+  .quarto-about-trestles .about-entity {
+    flex: 0 0 330px !important;
+    max-width: 330px !important;
   }
 
+  .quarto-about-trestles .about-image {
+    width: 300px !important;
+    height: 300px !important;
+  }
 }
 
 </style>

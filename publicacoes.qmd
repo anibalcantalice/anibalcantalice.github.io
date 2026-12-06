@@ -1,5 +1,11 @@
 ---
 title: "Publicações"
+# Resumo para o Google e para links compartilhados
+description-meta: "Artigos, livros, capítulos e textos de divulgação científica de Aníbal Cantalice sobre etnobiologia, conservação e sistemas socioecológicos."
+open-graph:
+  description: "Artigos, livros, capítulos e textos de divulgação científica de Aníbal Cantalice sobre etnobiologia, conservação e sistemas socioecológicos."
+twitter-card:
+  description: "Artigos, livros, capítulos e textos de divulgação científica de Aníbal Cantalice sobre etnobiologia, conservação e sistemas socioecológicos."
 lang: pt
 page-layout: full
 toc: false
@@ -29,6 +35,9 @@ toc: false
 }
 
 .pub-card {
+  display: block;
+  width: 100%;
+  font: inherit;
   border-radius: 12px;
   padding: 22px 15px;
   text-align: center;
@@ -48,6 +57,17 @@ toc: false
 .pub-card.ativo {
   border-color: currentColor;
   box-shadow: 0 0 0 1px currentColor;
+}
+
+/* Contorno visível ao navegar com a tecla Tab */
+.pub-card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.pub-card-titulo,
+.pub-card-numero {
+  display: block;
 }
 
 
@@ -715,7 +735,11 @@ Object.entries(categorias).forEach(([codigo, cat]) => {
       p => p.category === codigo
     ).length;
 
-  const card = document.createElement("div");
+  const card = document.createElement("button");
+
+  card.type = "button";
+
+  card.setAttribute("aria-pressed", "false");
 
   card.className =
     `pub-card card-${codigo}`;
@@ -727,17 +751,17 @@ Object.entries(categorias).forEach(([codigo, cat]) => {
 
   card.innerHTML = `
 
-    <div class="pub-icon-box">
+    <span class="pub-icon-box" aria-hidden="true">
       ${cat.icone}
-    </div>
+    </span>
 
-    <div class="pub-card-titulo">
+    <span class="pub-card-titulo">
       ${cat.nome}
-    </div>
+    </span>
 
-    <div class="pub-card-numero">
+    <span class="pub-card-numero">
       ${n} ${n === 1 ? "publicação" : "publicações"}
-    </div>
+    </span>
 
   `;
 
@@ -891,6 +915,15 @@ else {
 
 }
 
+
+document
+  .querySelectorAll(".pub-card")
+  .forEach(
+    x => x.setAttribute(
+      "aria-pressed",
+      x.classList.contains("ativo") ? "true" : "false"
+    )
+  );
 
 renderizarLista(categoria);
 

@@ -1,5 +1,13 @@
 ---
 title: ""
+pagetitle: "Sobre"
+image: /img/Capa.jpeg
+# Resumo para o Google e para links compartilhados
+description-meta: "Formação, interesses de pesquisa e competências de Aníbal Cantalice em etnobiologia, macroetnobiologia, estatística e programação em R."
+open-graph:
+  description: "Formação, interesses de pesquisa e competências de Aníbal Cantalice em etnobiologia, macroetnobiologia, estatística e programação em R."
+twitter-card:
+  description: "Formação, interesses de pesquisa e competências de Aníbal Cantalice em etnobiologia, macroetnobiologia, estatística e programação em R."
 toc: true
 toc-title: "Nesta página"
 toc-location: right
@@ -478,6 +486,34 @@ toc-depth: 2
 }
 
 
+/* Botão desativado enquanto o PDF não existe */
+.cv-button-disabled,
+.cv-button-disabled:hover {
+  color: #adb5bd;
+
+  border-color: #dee2e6;
+
+  border-style: dashed;
+
+  cursor: not-allowed;
+}
+
+
+.cv-badge {
+  margin-left: 4px;
+
+  padding: 1px 7px;
+
+  border-radius: 10px;
+
+  background-color: #f1f3f5;
+
+  color: #6c757d;
+
+  font-size: 0.72rem;
+}
+
+
 
 /* =========================================================
    RESPONSIVO
@@ -665,7 +701,7 @@ No caminho, acabei desenvolvendo outras duas paixões: Estatística e Programaç
 
 <span class="interest-tag">Conservação</span>
 
-<span class="interest-tag">Ecologia Númerica</span>
+<span class="interest-tag">Ecologia Numérica</span>
 
 <span class="interest-tag">Etnobiologia</span>
 
@@ -852,9 +888,14 @@ Uma versão completa da minha trajetória acadêmica e profissional está dispon
 
 <div class="cv-box">
 
-<i class="bi bi-file-earmark-pdf"></i>
-Em Construção
-
-</a>
+<!--
+Quando o PDF ficar pronto:
+1. Salve o arquivo como img/curriculo.pdf (ou outro nome).
+2. Troque o bloco <span ...> ... </span> abaixo por:
+<a class="cv-button" href="img/curriculo.pdf" download><i class="bi bi-file-earmark-pdf"></i> Baixar currículo (PDF)</a>
+-->
+<span class="cv-button cv-button-disabled" role="link" aria-disabled="true" title="Em construção">
+<i class="bi bi-file-earmark-pdf"></i> Baixar currículo (PDF) <span class="cv-badge">Em construção</span>
+</span>
 
 </div>

@@ -1,69 +1,56 @@
-# Meu site em Quarto
+# Site de Aníbal Cantalice
 
-Template inicial de site pessoal/acadêmico feito com [Quarto](https://quarto.org),
-pronto para hospedar no GitHub Pages.
+Site pessoal e acadêmico de **Aníbal Cantalice**, etnobiólogo e cientista de dados,
+feito com [Quarto](https://quarto.org) e publicado no GitHub Pages.
 
-## Antes de começar
+**Endereço:** <https://anibalcantalice.github.io/>
 
-1. Instale o **Quarto**: https://quarto.org/docs/get-started/
-2. Tenha **R** e **RStudio** atualizados.
+## Páginas
 
-## Como usar
+| Arquivo | Página |
+|---|---|
+| `index.qmd` | Início (foto e apresentação) |
+| `sobre.qmd` | Sobre (formação, interesses, competências e currículo) |
+| `blog/index.qmd` | Blog (em construção) |
+| `projetos.qmd` | Projetos (em construção) |
+| `publicacoes.qmd` | Publicações (lista e filtros por tipo) |
 
-1. Abra a pasta no RStudio (ou em qualquer editor).
-2. Edite os arquivos `.qmd` com o seu conteúdo:
-   - `index.qmd` — página inicial (foto + apresentação)
-   - `sobre.qmd` — sua trajetória
-   - `blog/` — posts do blog (duplique a pasta em `blog/posts/` para criar novos)
-   - `projetos.qmd` e `publicacoes.qmd`
-3. Ajuste o menu, o título e os links em `_quarto.yml`.
-4. Troque a imagem `img/avatar.png` pela sua foto (pode manter o mesmo nome).
-5. Substitua todos os `seuusuario`, `Seu Nome` e `seu@email.com`.
+O menu, o título do site e os links de perfis (ORCID, Google Scholar, Scopus,
+Lattes, GitHub, ResearchGate, LinkedIn e e-mail) ficam em `_quarto.yml`.
+As imagens ficam na pasta `img/`.
 
-## Visualizar localmente
+## Como editar
 
-No terminal, dentro da pasta:
+- **Publicações:** em `publicacoes.qmd`, copie um bloco `{ title: ..., author: ..., date: ..., category: ..., path: ..., description: ... }`
+  e preencha. A categoria pode ser `artigo`, `capitulo`, `livro` ou `divulgacao`.
+  A lista é ordenada pela data automaticamente.
+- **Novo post no blog:** crie uma pasta em `blog/posts/nome-do-post/` com um
+  arquivo `index.qmd`.
+- **Currículo em PDF:** quando o arquivo estiver pronto, siga as instruções
+  do comentário na seção "Currículo" de `sobre.qmd`.
+
+## Visualizar no computador
+
+No terminal, dentro desta pasta:
 
 ```bash
 quarto preview
 ```
 
-O site abre no navegador e atualiza sozinho enquanto você edita.
+O site abre no navegador e se atualiza enquanto você edita.
 
-## Publicar no GitHub Pages
+## Publicar
 
-### Passo 1 — Criar o repositório
-
-- Para o endereço ficar `https://seuusuario.github.io/` (sem subpasta),
-  nomeie o repositório **exatamente** como `seuusuario.github.io`.
-- Qualquer outro nome resulta em `https://seuusuario.github.io/nome-do-repo/`.
-
-### Passo 2 — Enviar os arquivos
+A publicação é automática. O GitHub Action em `.github/workflows/publish.yml`
+monta o site e publica na branch `gh-pages` a cada `git push` na branch `main`:
 
 ```bash
-git init
 git add .
-git commit -m "Primeira versão do site"
-git branch -M main
-git remote add origin https://github.com/seuusuario/seuusuario.github.io.git
-git push -u origin main
+git commit -m "Descreva a mudança"
+git push
 ```
 
-### Passo 3 — Publicar
+Em poucos minutos a nova versão aparece em <https://anibalcantalice.github.io/>.
 
-**Opção A (mais simples, manual):** renderize e publique com um comando:
-
-```bash
-quarto publish gh-pages
-```
-
-Depois vá em **Settings → Pages** do repositório e confirme que a fonte é a
-branch `gh-pages`.
-
-**Opção B (automática):** este projeto já inclui um GitHub Action em
-`.github/workflows/publish.yml`. A cada `git push` na branch `main`, o site
-é renderizado e publicado sozinho. Em **Settings → Pages**, aponte a fonte
-para a branch `gh-pages`. Se o seu site executa código R, descomente o bloco
-do R dentro do arquivo do workflow.
-
-Pronto! Em poucos minutos o site fica no ar.
+A pasta `_site/` é só a versão local gerada pelo `quarto render` e não vai
+para o GitHub.

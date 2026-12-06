@@ -1,5 +1,12 @@
 ---
 title: ""
+pagetitle: "Projetos"
+# Resumo para o Google e para links compartilhados
+description-meta: "Projetos de pesquisa de Aníbal Cantalice em etnobiologia e conservação."
+open-graph:
+  description: "Projetos de pesquisa de Aníbal Cantalice em etnobiologia e conservação."
+twitter-card:
+  description: "Projetos de pesquisa de Aníbal Cantalice em etnobiologia e conservação."
 ---
 
 <style>

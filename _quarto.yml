@@ -4,7 +4,12 @@ project:
 website:
   title: "Aníbal Cantalice"
   description: "Site pessoal e acadêmico"
-  site-url: "https://Anibal-Cantalice.github.io"
+  site-url: "https://anibalcantalice.github.io"
+
+  # Imagem e resumo que aparecem ao compartilhar o link (WhatsApp, LinkedIn etc.)
+  image: /img/Capa.jpeg
+  open-graph: true
+  twitter-card: true
 
   navbar:
     left:
@@ -38,16 +43,16 @@ website:
       # Scopus
       - text: "{{< ai scopus >}}"
         href: "https://www.scopus.com/authid/detail.uri?authorId=58292756900"
-        aria-label: Scopus ID
+        aria-label: Scopus
 
       # Lattes
       - text: "{{< ai lattes >}}"
-        href: "http://lattes.cnpq.br/6088144368015242"
+        href: "https://lattes.cnpq.br/6088144368015242"
         aria-label: Lattes
 
       # GitHub
       - icon: github
-        href: ""
+        href: "https://github.com/anibalcantalice"
         aria-label: GitHub
 
       # ResearchGate
@@ -57,7 +62,7 @@ website:
 
       # LinkedIn
       - icon: linkedin
-        href: ""
+        href: "https://www.linkedin.com/in/an%C3%ADbal-cantalice-05594117a/"
         aria-label: LinkedIn
 
       # E-mail
@@ -82,100 +87,91 @@ format:
 
           /* =====================================================
              CORES DOS ÍCONES DA NAVBAR
+             (identificados pelo endereço do link)
              ===================================================== */
 
-
           /* ORCID */
-          .navbar a[aria-label="ORCID"],
-          .navbar a[aria-label="ORCID"] * {
+          .navbar a[href*="orcid.org"],
+          .navbar a[href*="orcid.org"] * {
             color: #A6CE39 !important;
             fill: #A6CE39 !important;
           }
 
-
           /* GOOGLE SCHOLAR */
-          .navbar a[aria-label="Google Scholar"],
-          .navbar a[aria-label="Google Scholar"] * {
+          .navbar a[href*="scholar.google"],
+          .navbar a[href*="scholar.google"] * {
             color: #4285F4 !important;
             fill: #4285F4 !important;
           }
 
-
           /* SCOPUS */
-          .navbar a[aria-label="Scopus"],
-          .navbar a[aria-label="Scopus"] * {
+          .navbar a[href*="scopus.com"],
+          .navbar a[href*="scopus.com"] * {
             color: #E9711C !important;
             fill: #E9711C !important;
           }
 
-
           /* LATTES */
-          .navbar a[aria-label="Lattes"],
-          .navbar a[aria-label="Lattes"] * {
+          .navbar a[href*="lattes.cnpq.br"],
+          .navbar a[href*="lattes.cnpq.br"] * {
             color: #3264A8 !important;
             fill: #3264A8 !important;
           }
 
-
           /* GITHUB */
-          .navbar a[aria-label="GitHub"],
-          .navbar a[aria-label="GitHub"] * {
+          .navbar a[href*="github.com"],
+          .navbar a[href*="github.com"] * {
             color: #181717 !important;
             fill: #181717 !important;
           }
 
-
           /* RESEARCHGATE */
-          .navbar a[aria-label="ResearchGate"],
-          .navbar a[aria-label="ResearchGate"] * {
+          .navbar a[href*="researchgate.net"],
+          .navbar a[href*="researchgate.net"] * {
             color: #00CCBB !important;
             fill: #00CCBB !important;
           }
 
-
           /* LINKEDIN */
-          .navbar a[aria-label="LinkedIn"],
-          .navbar a[aria-label="LinkedIn"] * {
+          .navbar a[href*="linkedin.com"],
+          .navbar a[href*="linkedin.com"] * {
             color: #0A66C2 !important;
             fill: #0A66C2 !important;
           }
 
-
           /* E-MAIL */
-          .navbar a[aria-label="E-mail"],
-          .navbar a[aria-label="E-mail"] * {
+          .navbar a[href^="mailto:"],
+          .navbar a[href^="mailto:"] * {
             color: #6C757D !important;
             fill: #6C757D !important;
           }
-
 
 
           /* =====================================================
              EFEITO AO PASSAR O MOUSE
              ===================================================== */
 
-          .navbar a[aria-label="ORCID"],
-          .navbar a[aria-label="Google Scholar"],
-          .navbar a[aria-label="Scopus"],
-          .navbar a[aria-label="Lattes"],
-          .navbar a[aria-label="GitHub"],
-          .navbar a[aria-label="ResearchGate"],
-          .navbar a[aria-label="LinkedIn"],
-          .navbar a[aria-label="E-mail"] {
+          .navbar a[href*="orcid.org"],
+          .navbar a[href*="scholar.google"],
+          .navbar a[href*="scopus.com"],
+          .navbar a[href*="lattes.cnpq.br"],
+          .navbar a[href*="github.com"],
+          .navbar a[href*="researchgate.net"],
+          .navbar a[href*="linkedin.com"],
+          .navbar a[href^="mailto:"] {
             transition:
               opacity 0.15s ease,
               transform 0.15s ease;
           }
 
-
-          .navbar a[aria-label="ORCID"]:hover,
-          .navbar a[aria-label="Google Scholar"]:hover,
-          .navbar a[aria-label="Scopus"]:hover,
-          .navbar a[aria-label="Lattes"]:hover,
-          .navbar a[aria-label="GitHub"]:hover,
-          .navbar a[aria-label="ResearchGate"]:hover,
-          .navbar a[aria-label="LinkedIn"]:hover,
-          .navbar a[aria-label="E-mail"]:hover {
+          .navbar a[href*="orcid.org"]:hover,
+          .navbar a[href*="scholar.google"]:hover,
+          .navbar a[href*="scopus.com"]:hover,
+          .navbar a[href*="lattes.cnpq.br"]:hover,
+          .navbar a[href*="github.com"]:hover,
+          .navbar a[href*="researchgate.net"]:hover,
+          .navbar a[href*="linkedin.com"]:hover,
+          .navbar a[href^="mailto:"]:hover {
             opacity: 0.70;
             transform: translateY(-1px);
           }

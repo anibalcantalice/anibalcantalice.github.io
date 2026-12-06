@@ -1,5 +1,12 @@
 ---
 title: ""
+pagetitle: "Blog"
+# Resumo para o Google e para links compartilhados
+description-meta: "Textos e reflexões de Aníbal Cantalice sobre pesquisa, etnobiologia e análise de dados."
+open-graph:
+  description: "Textos e reflexões de Aníbal Cantalice sobre pesquisa, etnobiologia e análise de dados."
+twitter-card:
+  description: "Textos e reflexões de Aníbal Cantalice sobre pesquisa, etnobiologia e análise de dados."
 page-layout: full
 title-block-banner: true
 ---
