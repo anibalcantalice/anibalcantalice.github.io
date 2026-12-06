@@ -37,6 +37,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -77,6 +79,29 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Procurar"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-lista-projetos .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-lista-projetos'] = new List('listing-lista-projetos', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <style>
 
 /* =====================================================
@@ -172,21 +197,50 @@ ul.task-list li input[type="checkbox"] {
 
 </style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
-<meta property="og:title" content="Projetos">
+<meta property="og:title" content="Projetos – Aníbal Cantalice">
 <meta property="og:description" content="Projetos de pesquisa de Aníbal Cantalice em etnobiologia e conservação.">
 <meta property="og:image" content="https://anibalcantalice.github.io/img/Capa.jpeg">
 <meta property="og:site_name" content="Aníbal Cantalice">
 <meta property="og:image:height" content="1280">
 <meta property="og:image:width" content="960">
-<meta name="twitter:title" content="Projetos">
+<meta name="twitter:title" content="Projetos – Aníbal Cantalice">
 <meta name="twitter:description" content="Projetos de pesquisa de Aníbal Cantalice em etnobiologia e conservação.">
 <meta name="twitter:image" content="https://anibalcantalice.github.io/img/Capa.jpeg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar para o conteúdo principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -271,83 +325,61 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1">
 
-
-
-
-<style>
-
-.construction-box {
-  min-height: 55vh;
-
-  display: flex;
-  flex-direction: column;
-
-  align-items: center;
-  justify-content: center;
-
-  text-align: center;
-}
-
-/* Ícone */
-.construction-icon {
-  font-size: 3rem;
-  margin-bottom: 1rem;
-  color: #6c757d;
-  text-align: center;
-}
-
-/* Em construção */
-.construction-title {
-  font-size: 1.7rem;
-  font-weight: 650;
-
-  margin-bottom: 1rem;
-
-  color: #343a40;
-
-  text-align: center;
-}
-
-/* Texto abaixo */
-.construction-text {
-  max-width: 520px;
-
-  margin-left: auto;
-  margin-right: auto;
-
-  font-size: 0.95rem;
-  line-height: 1.5;
-
-  color: #6c757d;
-
-  text-align: center !important;
-}
-
-/* Garante que o parágrafo criado pelo Quarto também fique centralizado */
-.construction-text p {
-  margin: 0;
-
-  text-align: center !important;
-}
-
-</style>
-<div class="construction-box">
-<div class="construction-icon">
-<p><i class="bi bi-tools"></i></p>
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Projetos</h1>
 </div>
-<div class="construction-title">
-<p>Em construção</p>
-</div>
-<div class="construction-text">
-<p>Esta seção está sendo preparada. Em breve, você encontrará aqui meus principais projetos de pesquisa e desenvolvimento.</p>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div id="listing-lista-projetos" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1796563013230" data-listing-reading-time-sort="2" data-listing-word-count-sort="323">
+<a href="./projetos/fitoterapia-farmacia-viva/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Fitoterapia na Atenção Primária à Saúde: implementação, percepções e resultados da Farmácia Viva no SUS
+</h5>
+<div class="card-subtitle listing-subtitle">
+2025 – em andamento
 </div>
 </div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1796563013230" data-listing-reading-time-sort="2" data-listing-word-count-sort="371">
+<a href="./projetos/sistemas-medicos-locais/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Sistemas Médicos Locais e Recursos Medicinais: Abordagens Teóricas e Metodológicas do Local ao Global
+</h5>
+<div class="card-subtitle listing-subtitle">
+2024 – em andamento
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">Nenhum item correspondente</div>
+</div>
+
 
 
 
