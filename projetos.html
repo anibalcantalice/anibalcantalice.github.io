@@ -89,9 +89,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-status','listing-periodo','listing-resumo','listing-icone',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-subtitle","listing-status","listing-periodo","listing-resumo","listing-icone","listing-inicio","listing-description-meta","listing-toc","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -348,34 +348,29 @@ window.Quarto = {
 </header>
 
 
-<div id="listing-lista-projetos" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1796563013230" data-listing-reading-time-sort="2" data-listing-word-count-sort="323">
-<a href="./projetos/fitoterapia-farmacia-viva/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Fitoterapia na Atenção Primária à Saúde: implementação, percepções e resultados da Farmácia Viva no SUS
-</h5>
-<div class="card-subtitle listing-subtitle">
-2025 – em andamento
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1796563013230" data-listing-reading-time-sort="2" data-listing-word-count-sort="371">
-<a href="./projetos/sistemas-medicos-locais/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Sistemas Médicos Locais e Recursos Medicinais: Abordagens Teóricas e Metodológicas do Local ao Global
-</h5>
-<div class="card-subtitle listing-subtitle">
-2024 – em andamento
-</div>
-</div>
-</div></a>
-</div>
+<div id="listing-lista-projetos" class="quarto-listing quarto-listing-container-custom">
+<div class="proj-grade">
+
+<a class="proj-card proj-cor-0" href="./projetos/fitoterapia-farmacia-viva/index.html" data-index="0" data-listing-file-modified-sort="1796571538666" data-listing-reading-time-sort="2" data-listing-word-count-sort="323">
+  <i class="bi bi-capsule proj-fundo" aria-hidden="true"></i>
+  <div>
+    <div class="proj-meta">Em andamento · Desde 2025</div>
+    <div class="proj-titulo">Fitoterapia na Atenção Primária à Saúde: implementação, percepções e resultados da Farmácia Viva no SUS</div>
+    <div class="proj-resumo">Como a fitoterapia e a Farmácia Viva são implementadas na Atenção Primária do SUS, nas dimensões institucional, profissional e do usuário.</div>
+  </div>
+  <span class="proj-botao">Ver projeto <i class="bi bi-arrow-right"></i></span>
+</a>
+
+<a class="proj-card proj-cor-1" href="./projetos/sistemas-medicos-locais/index.html" data-index="1" data-listing-file-modified-sort="1796571538666" data-listing-reading-time-sort="2" data-listing-word-count-sort="371">
+  <i class="bi bi-globe-americas proj-fundo" aria-hidden="true"></i>
+  <div>
+    <div class="proj-meta">Em andamento · Desde 2024</div>
+    <div class="proj-titulo">Sistemas Médicos Locais e Recursos Medicinais: Abordagens Teóricas e Metodológicas do Local ao Global</div>
+    <div class="proj-resumo">Estrutura e dinâmica dos sistemas médicos locais, do local ao global, com métodos para estudos comparáveis em etnobiologia.</div>
+  </div>
+  <span class="proj-botao">Ver projeto <i class="bi bi-arrow-right"></i></span>
+</a>
+
 </div>
 <div class="listing-no-matching d-none">Nenhum item correspondente</div>
 </div>
