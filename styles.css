@@ -55,3 +55,115 @@ p {
     padding: 0.3rem 0.5rem;
   }
 }
+
+/* ===================================================
+   PÁGINAS DE PROJETO
+   =================================================== */
+
+/* Pessoas envolvidas */
+.projeto-pessoas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 12px;
+  margin-bottom: 2rem;
+}
+
+.pessoa {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid #e3e6e8;
+  border-radius: 10px;
+}
+
+.pessoa .bi {
+  font-size: 1.8rem;
+  color: #6c757d;
+}
+
+.pessoa-nome {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.pessoa-nome a {
+  text-decoration: none;
+}
+
+.pessoa-inst {
+  font-size: 0.85rem;
+  color: #6c757d;
+  line-height: 1.2;
+}
+
+/* Produtos relacionados (mesmo visual da página de Publicações) */
+.projeto-produtos {
+  margin-bottom: 2rem;
+}
+
+.produto {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid #dfe2e5;
+}
+
+.produto > .bi {
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ddecff;
+  color: #1769aa;
+  font-size: 1.1rem;
+}
+
+.produto-vazio {
+  color: #6c757d;
+}
+
+.produto-vazio > .bi {
+  background: #f1f3f5;
+  color: #6c757d;
+}
+
+.produto-titulo {
+  font-weight: 600;
+}
+
+.produto-detalhes {
+  font-size: 0.88rem;
+  color: #6c757d;
+}
+
+/* Cards da página Projetos (sem imagem) */
+#listing-lista-projetos .card {
+  border: 1px solid #e3e6e8;
+  border-top: 4px solid #18845c;
+  border-radius: 12px;
+  background: #f4fbf7;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+#listing-lista-projetos .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+}
+
+#listing-lista-projetos .card-title {
+  font-weight: 650;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  color: #1f2d27;
+}
+
+#listing-lista-projetos .card-subtitle {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #18845c;
+}

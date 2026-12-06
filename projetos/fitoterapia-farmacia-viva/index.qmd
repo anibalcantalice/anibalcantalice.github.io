@@ -1,0 +1,79 @@
+---
+title: "Fitoterapia na Atenção Primária à Saúde: implementação, percepções e resultados da Farmácia Viva no SUS"
+# Período exibido no card e no topo da página
+subtitle: "2025 – em andamento"
+# Ano de início, usado só para ordenar os cards (o mais recente aparece primeiro)
+inicio: 2025
+description-meta: "Projeto de pesquisa sobre a implementação da fitoterapia e da Farmácia Viva na Atenção Primária à Saúde do SUS."
+toc: false
+---
+
+## Descrição
+
+A incorporação das Medicinas Tradicionais, Complementares e Integrativas aos sistemas públicos de saúde é recomendada pela Organização Mundial da Saúde. No Brasil, ela se materializou na Política Nacional de Práticas Integrativas e Complementares (PNPIC) e na Política Nacional de Plantas Medicinais e Fitoterápicos (PNPMF), que têm a Farmácia Viva como estratégia central na Atenção Primária à Saúde (APS). A expansão da fitoterapia no SUS, porém, não garante sua consolidação, pois a literatura mostra implementação heterogênea, descontinuidade de programas e lacunas na formação profissional.
+
+Este projeto parte do entendimento de que a fitoterapia no SUS vai além do ato de prescrever. Ela resulta da interação entre três dimensões, sendo (i) a institucional, que inclui o arranjo da Farmácia Viva, a gestão e a sustentabilidade do serviço; (ii) a profissional, que envolve formação, conhecimento, confiança na prescrição e percepção de eficácia e segurança; e (iii) a do usuário, marcada pela aceitação, pela satisfação com o tratamento e pela articulação entre o saber biomédico e os saberes populares sobre plantas medicinais. A partir desse referencial, o projeto reúne estudos que investigam a implementação da fitoterapia na APS em cada uma dessas dimensões, produzindo evidências sobre estrutura, processos e resultados dos serviços que orientem a consolidação da Farmácia Viva no SUS.
+
+## Pessoas envolvidas
+
+<!-- Para cada pessoa, copie um bloco <div class="pessoa"> ... </div>.
+     A segunda linha é o papel no projeto. O link do Lattes é opcional. -->
+
+<div class="projeto-pessoas">
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome"><a href="https://lattes.cnpq.br/6088144368015242" target="_blank" rel="noopener">Aníbal da Silva Cantalice</a></div>
+<div class="pessoa-inst">Coordenador</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Paula Thayanne da Mata</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Oliver Lopes dos Santos</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Ana Maria Soares Pereira</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Fabio Carmona</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+</div>
+
+## Produtos relacionados
+
+<!-- Para cada produto, copie um bloco <div class="produto"> ... </div>.
+     Ícones: bi-file-earmark-text (artigo), bi-book-half (capítulo),
+     bi-easel (apresentação), bi-database (dados). -->
+
+<div class="projeto-produtos">
+
+<div class="produto produto-vazio">
+<i class="bi bi-hourglass-split"></i>
+<div>Em breve.</div>
+</div>
+
+</div>

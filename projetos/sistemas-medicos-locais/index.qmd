@@ -1,0 +1,81 @@
+---
+title: "Sistemas Médicos Locais e Recursos Medicinais: Abordagens Teóricas e Metodológicas do Local ao Global"
+# Período exibido no card e no topo da página
+subtitle: "2024 – em andamento"
+# Ano de início, usado só para ordenar os cards (o mais recente aparece primeiro)
+inicio: 2024
+description-meta: "Projeto de pesquisa sobre a estrutura e a dinâmica dos sistemas médicos locais e o uso de recursos medicinais, do local ao global."
+toc: false
+---
+
+## Descrição
+
+Grande parte dos estudos etnobiológicos sobre recursos medicinais se concentra em inventários de espécies, partes usadas e alvos terapêuticos, geralmente baseados em estudos de caso pontuais e conduzidos com métodos pouco padronizados. Essas limitações dificultam a comparação entre estudos e a compreensão de como os sistemas médicos locais se organizam, se transformam e respondem às mudanças ao seu redor.
+
+Este projeto entende os sistemas médicos locais como sistemas socioecológicos e bioculturais, formados pelos conhecimentos, práticas e recursos que as pessoas mobilizam para reconhecer, prevenir e tratar doenças, e moldados pela interação entre fatores culturais, socioeconômicos e ambientais. Nessa perspectiva, a escolha e o uso de recursos medicinais resultam de processos como a preferência, a incorporação de novos recursos e a diversificação terapêutica, e são afetados por mudanças socioeconômicas, pela modificação das paisagens, pelas mudanças climáticas, pela disponibilidade de espécies e pelo contato com o sistema biomédico.
+
+Esses processos operam em diferentes escalas, desde as decisões individuais até padrões regionais e globais, o que exige abordagens que integrem estudos locais, sínteses de evidências e análises em macroescala a partir de bases de dados globais, bem como métodos capazes de identificar e corrigir vieses de amostragem. A partir desse referencial, o projeto reúne estudos que investigam a estrutura e a dinâmica dos sistemas médicos locais em diferentes escalas e que desenvolvem e avaliam métodos para a etnobiologia, produzindo evidências que orientem a conservação da biodiversidade e do conhecimento tradicional, a seleção de espécies para bioprospecção e cultivo e a integração dos recursos medicinais às políticas públicas de saúde.
+
+## Pessoas envolvidas
+
+<!-- Para cada pessoa, copie um bloco <div class="pessoa"> ... </div>.
+     A segunda linha é o papel no projeto. O link do Lattes é opcional. -->
+
+<div class="projeto-pessoas">
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome"><a href="https://lattes.cnpq.br/6088144368015242" target="_blank" rel="noopener">Aníbal da Silva Cantalice</a></div>
+<div class="pessoa-inst">Coordenador</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Paula Thayanne da Mata</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Oliver Lopes dos Santos</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Ana Maria Soares Pereira</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+<div class="pessoa">
+<i class="bi bi-person-circle"></i>
+<div>
+<div class="pessoa-nome">Fabio Carmona</div>
+<div class="pessoa-inst">Equipe de pesquisa</div>
+</div>
+</div>
+
+</div>
+
+## Produtos relacionados
+
+<!-- Para cada produto, copie um bloco <div class="produto"> ... </div>.
+     Ícones: bi-file-earmark-text (artigo), bi-book-half (capítulo),
+     bi-easel (apresentação), bi-database (dados). -->
+
+<div class="projeto-produtos">
+
+<div class="produto produto-vazio">
+<i class="bi bi-hourglass-split"></i>
+<div>Em breve.</div>
+</div>
+
+</div>
