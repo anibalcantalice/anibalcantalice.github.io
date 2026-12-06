@@ -3,6 +3,11 @@ title: "Fitoterapia na Atenção Primária à Saúde: implementação, percepç�
 # Período exibido no card e no topo da página
 subtitle: "2025 – em andamento"
 # Ano de início, usado só para ordenar os cards (o mais recente aparece primeiro)
+# Situação, período, resumo curto e ícone exibidos no card da página Projetos
+status: "Em andamento"
+periodo: "Desde 2025"
+resumo: "Como a fitoterapia e a Farmácia Viva são implementadas na Atenção Primária do SUS, nas dimensões institucional, profissional e do usuário."
+icone: "bi-capsule"
 inicio: 2025
 description-meta: "Projeto de pesquisa sobre a implementação da fitoterapia e da Farmácia Viva na Atenção Primária à Saúde do SUS."
 toc: false

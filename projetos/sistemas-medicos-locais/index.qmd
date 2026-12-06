@@ -3,6 +3,11 @@ title: "Sistemas Médicos Locais e Recursos Medicinais: Abordagens Teóricas e M
 # Período exibido no card e no topo da página
 subtitle: "2024 – em andamento"
 # Ano de início, usado só para ordenar os cards (o mais recente aparece primeiro)
+# Situação, período, resumo curto e ícone exibidos no card da página Projetos
+status: "Em andamento"
+periodo: "Desde 2024"
+resumo: "Estrutura e dinâmica dos sistemas médicos locais, do local ao global, com métodos para estudos comparáveis em etnobiologia."
+icone: "bi-globe-americas"
 inicio: 2024
 description-meta: "Projeto de pesquisa sobre a estrutura e a dinâmica dos sistemas médicos locais e o uso de recursos medicinais, do local ao global."
 toc: false

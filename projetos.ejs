@@ -1,0 +1,15 @@
+```{=html}
+<div class="proj-grade">
+<% items.forEach(function(item, i) { %>
+<a class="proj-card proj-cor-<%= i % 2 %>" href="<%- item.path %>" <%= metadataAttrs(item) %>>
+  <i class="bi <%= item.icone || 'bi-flower1' %> proj-fundo" aria-hidden="true"></i>
+  <div>
+    <div class="proj-meta"><%= item.status || '' %><% if (item.status && item.periodo) { %> · <% } %><%= item.periodo || '' %></div>
+    <div class="proj-titulo"><%= item.title %></div>
+    <div class="proj-resumo"><%= item.resumo || '' %></div>
+  </div>
+  <span class="proj-botao">Ver projeto <i class="bi bi-arrow-right"></i></span>
+</a>
+<% }); %>
+</div>
+```

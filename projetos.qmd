@@ -12,10 +12,9 @@ toc: false
 listing:
   id: lista-projetos
   contents: projetos/*/index.qmd
-  type: grid
-  grid-columns: 3
+  template: projetos.ejs
   sort: "inicio desc"
-  fields: [title, subtitle]
+  fields: [title, status, periodo, resumo, icone]
   sort-ui: false
   filter-ui: false
 ---
