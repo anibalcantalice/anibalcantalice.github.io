@@ -5,5 +5,17 @@
       "/projetos/fitoterapia-farmacia-viva/index.html",
       "/projetos/sistemas-medicos-locais/index.html"
     ]
+  },
+  {
+    "listing": "/projetos/fitoterapia-farmacia-viva/index.html",
+    "items": [
+      "/projetos/sistemas-medicos-locais/index.html"
+    ]
+  },
+  {
+    "listing": "/projetos/sistemas-medicos-locais/index.html",
+    "items": [
+      "/projetos/fitoterapia-farmacia-viva/index.html"
+    ]
   }
 ]
