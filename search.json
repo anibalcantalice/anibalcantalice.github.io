@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Aníbal Cantalice",
+    "section": "",
+    "text": "Em construção\n\n\nEsta seção está sendo preparada. Em breve, você encontrará aqui textos, reflexões e conteúdos relacionados à minha pesquisa e trajetória acadêmica."
+  },
+  {
     "objectID": "sobre.html",
     "href": "sobre.html",
     "title": "Aníbal Cantalice",
@@ -18,7 +25,7 @@
     "href": "sobre.html#interesses-de-pesquisa",
     "title": "Aníbal Cantalice",
     "section": "Interesses de pesquisa",
-    "text": "Interesses de pesquisa\n\nConservação\nEcologia Númerica\nEtnobiologia\nMacroetnobiologia\nSistemas socioecológicos"
+    "text": "Interesses de pesquisa\n\nConservação\nEcologia Numérica\nEtnobiologia\nMacroetnobiologia\nSistemas socioecológicos"
   },
   {
     "objectID": "sobre.html#competências",
@@ -32,7 +39,7 @@
     "href": "sobre.html#currículo",
     "title": "Aníbal Cantalice",
     "section": "Currículo",
-    "text": "Currículo\n\nUma versão completa da minha trajetória acadêmica e profissional está disponível no currículo abaixo.\n\n\n Em Construção"
+    "text": "Currículo\n\nUma versão completa da minha trajetória acadêmica e profissional está disponível no currículo abaixo.\n\n\n\n  Baixar currículo (PDF) Em construção"
   },
   {
     "objectID": "projetos.html",
@@ -42,25 +49,11 @@
     "text": "Em construção\n\n\nEsta seção está sendo preparada. Em breve, você encontrará aqui meus principais projetos de pesquisa e desenvolvimento."
   },
   {
-    "objectID": "blog/posts/primeiro-post/index.html",
-    "href": "blog/posts/primeiro-post/index.html",
-    "title": "Meu primeiro post",
+    "objectID": "publicacoes.html",
+    "href": "publicacoes.html",
+    "title": "Publicações",
     "section": "",
-    "text": "Este é um post de exemplo. Para criar um novo, basta duplicar esta pasta dentro de blog/posts/, renomeá-la e editar o texto."
-  },
-  {
-    "objectID": "blog/posts/primeiro-post/index.html#escrevendo-com-r",
-    "href": "blog/posts/primeiro-post/index.html#escrevendo-com-r",
-    "title": "Meu primeiro post",
-    "section": "Escrevendo com R",
-    "text": "Escrevendo com R\nComo o site é feito em Quarto, você pode misturar texto com código R que é executado de verdade na hora de gerar a página:\n\nx &lt;- rnorm(100)\nmean(x)\n\n[1] 0.1474291\n\n\nE também gerar gráficos automaticamente:\n\nhist(x, col = \"steelblue\", main = \"\", xlab = \"Valores\")\n\n\n\n\nUm histograma de exemplo\n\n\n\n\nEscreva em Markdown normalmente: negrito, itálico, listas, links e imagens funcionam como esperado."
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Aníbal Cantalice",
-    "section": "",
-    "text": "Em construção\n\n\nEsta seção está sendo preparada. Em breve, você encontrará aqui textos, reflexões e conteúdos relacionados à minha pesquisa e trajetória acadêmica."
+    "text": "Todas as publicações\n\n\nMostrar todas"
   },
   {
     "objectID": "index.html",
@@ -68,12 +61,5 @@
     "title": "Aníbal Cantalice",
     "section": "",
     "text": "Sou Etnobiólogo e cientista de dados, doutor em Etnobiologia e Conservação da Natureza. Atuo com pesquisa de campo, análise de dados e métodos quantitativos para investigar sistemas socioecológicos.\n\nSaiba mais sobre mim →"
-  },
-  {
-    "objectID": "publicacoes.html",
-    "href": "publicacoes.html",
-    "title": "Publicações",
-    "section": "",
-    "text": "Todas as publicações\n\n\nMostrar todas"
   }
 ]
