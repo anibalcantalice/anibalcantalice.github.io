@@ -78,8 +78,19 @@ p {
 }
 
 .pessoa .bi {
-  font-size: 1.8rem;
-  color: #6c757d;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: #adb5bd;
+}
+
+/* Foto redonda do membro */
+.pessoa-foto {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e3e6e8;
 }
 
 .pessoa-nome {

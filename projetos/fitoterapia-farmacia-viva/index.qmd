@@ -23,20 +23,22 @@ Este projeto parte do entendimento de que a fitoterapia no SUS vai além do ato 
 
 <!-- Para cada pessoa, copie um bloco <div class="pessoa"> ... </div>.
      A segunda linha é o papel no projeto. O link do Lattes é opcional.
-     Coordenação em ordem alfabética, depois a equipe de pesquisa. -->
+     Coordenação em ordem alfabética, depois a equipe de pesquisa.
+     Foto: salve em img/equipe/ e troque a linha <i class="bi bi-person-circle"></i>
+     por <img class="pessoa-foto" src="/img/equipe/nome.jpg" alt="">. -->
 
 <div class="projeto-pessoas">
 
 <div class="pessoa">
-<i class="bi bi-person-circle"></i>
+<img class="pessoa-foto" src="/img/equipe/ana-maria-soares-pereira.jpg" alt="">
 <div>
-<div class="pessoa-nome">Ana Maria Soares Pereira</div>
+<div class="pessoa-nome"><a href="https://busca-cv-lattes.cnpq.br/curriculo/3440434999860942" target="_blank" rel="noopener">Ana Maria Soares Pereira</a></div>
 <div class="pessoa-inst">Coordenação</div>
 </div>
 </div>
 
 <div class="pessoa">
-<i class="bi bi-person-circle"></i>
+<img class="pessoa-foto" src="/img/Avatar.jpeg" alt="">
 <div>
 <div class="pessoa-nome"><a href="https://lattes.cnpq.br/6088144368015242" target="_blank" rel="noopener">Aníbal da Silva Cantalice</a></div>
 <div class="pessoa-inst">Coordenação</div>
@@ -44,17 +46,17 @@ Este projeto parte do entendimento de que a fitoterapia no SUS vai além do ato 
 </div>
 
 <div class="pessoa">
-<i class="bi bi-person-circle"></i>
+<img class="pessoa-foto" src="/img/equipe/fabio-carmona.jpg" alt="">
 <div>
-<div class="pessoa-nome">Fabio Carmona</div>
+<div class="pessoa-nome"><a href="https://busca-cv-lattes.cnpq.br/curriculo/0681372450236315" target="_blank" rel="noopener">Fabio Carmona</a></div>
 <div class="pessoa-inst">Coordenação</div>
 </div>
 </div>
 
 <div class="pessoa">
-<i class="bi bi-person-circle"></i>
+<img class="pessoa-foto" src="/img/equipe/paula-thayanne-da-mata.jpg" alt="">
 <div>
-<div class="pessoa-nome">Paula Thayanne da Mata</div>
+<div class="pessoa-nome"><a href="https://busca-cv-lattes.cnpq.br/curriculo/5022574663430360" target="_blank" rel="noopener">Paula Thayanne da Mata</a></div>
 <div class="pessoa-inst">Equipe de pesquisa</div>
 </div>
 </div>
