@@ -14,7 +14,7 @@ listing:
   contents: projetos/*/index.qmd
   template: projetos.ejs
   sort: "inicio desc"
-  fields: [title, status, periodo, resumo, icone]
+  fields: [title, status, periodo, resumo, icone, cor]
   sort-ui: false
   filter-ui: false
 ---

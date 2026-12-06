@@ -7,11 +7,24 @@ subtitle: "2024 – em andamento"
 status: "Em andamento"
 periodo: "Desde 2024"
 resumo: "Estrutura e dinâmica dos sistemas médicos locais, do local ao global, com métodos para estudos comparáveis em etnobiologia."
+cor: "azul"   # cor do card: verde ou azul
 icone: "bi-globe-americas"
 inicio: 2024
 description-meta: "Projeto de pesquisa sobre a estrutura e a dinâmica dos sistemas médicos locais e o uso de recursos medicinais, do local ao global."
-toc: false
+toc: true
+toc-title: "Nesta página"
+toc-location: right
+# Menu "Outros projetos" na lateral (atualiza sozinho)
+listing:
+  id: outros-projetos
+  contents: "../*/index.qmd"
+  template: ../../projetos-mini.ejs
+  sort: "inicio desc"
+  fields: [title, status, periodo, icone, cor]
 ---
+
+:::{#outros-projetos}
+:::
 
 ## Descrição
 

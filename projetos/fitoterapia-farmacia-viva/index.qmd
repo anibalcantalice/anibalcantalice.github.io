@@ -7,11 +7,24 @@ subtitle: "2025 – em andamento"
 status: "Em andamento"
 periodo: "Desde 2025"
 resumo: "Como a fitoterapia e a Farmácia Viva são implementadas na Atenção Primária do SUS, nas dimensões institucional, profissional e do usuário."
+cor: "verde"   # cor do card: verde ou azul
 icone: "bi-capsule"
 inicio: 2025
 description-meta: "Projeto de pesquisa sobre a implementação da fitoterapia e da Farmácia Viva na Atenção Primária à Saúde do SUS."
-toc: false
+toc: true
+toc-title: "Nesta página"
+toc-location: right
+# Menu "Outros projetos" na lateral (atualiza sozinho)
+listing:
+  id: outros-projetos
+  contents: "../*/index.qmd"
+  template: ../../projetos-mini.ejs
+  sort: "inicio desc"
+  fields: [title, status, periodo, icone, cor]
 ---
+
+:::{#outros-projetos}
+:::
 
 ## Descrição
 
